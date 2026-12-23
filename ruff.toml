@@ -1,0 +1,12 @@
+target-version = "py312"
+line-length = 120
+extend-exclude = ["frontend", "*/migrations/*"]
+
+[lint]
+select = ["E", "F", "I", "UP", "B", "DJ"]
+# DJ001 / DJ012: existing models are kept as they run in production
+ignore = ["DJ001", "DJ012"]
+
+[lint.per-file-ignores]
+# apps are configured in stages, some imports sit next to the settings they serve
+"config/settings.py" = ["E402"]

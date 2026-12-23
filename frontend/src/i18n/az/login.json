@@ -1,0 +1,15 @@
+{
+  "title": "Konsis platformasına giriş",
+  "subtitle": "Davam etmək üçün daxil olun",
+  "brandTagline": "Şirkətiniz üçün vahid iş platforması",
+  "brandSubtitle": "Menecerlər və müştərilər üçün təhlükəsiz korporativ portal",
+  "tabManager": "Menecer",
+  "tabClient": "Müştəri",
+  "email": "E-poçt",
+  "password": "Şifrə",
+  "submit": "Daxil ol",
+  "loading": "Yüklənir...",
+  "errorInvalid": "E-poçt və ya şifrə yanlışdır",
+  "errorGeneric": "Xəta baş verdi. Yenidən cəhd edin",
+  "errorTooMany": "Çox sayda cəhd. Bir az sonra yenidən yoxlayın"
+}

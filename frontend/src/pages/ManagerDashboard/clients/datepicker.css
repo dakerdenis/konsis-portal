@@ -1,0 +1,61 @@
+/* input field */
+.datepicker-input {
+  padding: 11px 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: #0f172a;
+  width: 100%;
+}
+.datepicker-input:focus {
+  outline: none;
+  border-color: #12327a;
+  box-shadow: 0 0 0 3px rgba(18, 50, 122, 0.1);
+}
+
+/* wrapper so the calendar fills the label width */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+/* calendar */
+.konsis-calendar {
+  font-family: var(--font-body) !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12) !important;
+  overflow: hidden;
+}
+.konsis-calendar .react-datepicker__header {
+  background: #12327a !important;
+  border-bottom: none !important;
+  padding-top: 14px;
+}
+.konsis-calendar .react-datepicker__current-month,
+.konsis-calendar .react-datepicker__day-name {
+  color: #fff !important;
+  font-weight: 600;
+}
+.konsis-calendar .react-datepicker__day {
+  border-radius: 7px;
+  transition: background 0.12s;
+}
+.konsis-calendar .react-datepicker__day:hover {
+  background: #eff6ff !important;
+}
+.konsis-calendar .react-datepicker__day--selected,
+.konsis-calendar .react-datepicker__day--keyboard-selected {
+  background: #12327a !important;
+  color: #fff !important;
+}
+.konsis-calendar .react-datepicker__day--today {
+  font-weight: 700;
+  color: #12327a;
+}
+.konsis-calendar .react-datepicker__navigation-icon::before {
+  border-color: #fff !important;
+}
+.konsis-calendar .react-datepicker__triangle {
+  display: none;
+}

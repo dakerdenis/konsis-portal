@@ -1,0 +1,9 @@
+/* Stretch CKEditor to the full field width in the admin */
+.field-description_az .django-ckeditor-widget,
+.field-description_en .django-ckeditor-widget {
+    width: 100% !important;
+}
+.field-description_az .cke,
+.field-description_en .cke {
+    width: 100% !important;
+}

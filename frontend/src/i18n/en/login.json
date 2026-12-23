@@ -1,0 +1,15 @@
+{
+  "title": "Sign in to Konsis platform",
+  "subtitle": "Sign in to continue",
+  "brandTagline": "One workspace for your company",
+  "brandSubtitle": "A secure corporate portal for managers and clients",
+  "tabManager": "Manager",
+  "tabClient": "Client",
+  "email": "Email",
+  "password": "Password",
+  "submit": "Sign in",
+  "loading": "Loading...",
+  "errorInvalid": "Invalid email or password",
+  "errorGeneric": "Something went wrong. Please try again",
+  "errorTooMany": "Too many attempts. Please try again later"
+}

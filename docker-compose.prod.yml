@@ -1,0 +1,51 @@
+services:
+  db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - konsis_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build: .
+    restart: always
+    env_file: .env
+    volumes:
+      - konsis_media:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+    command: >
+      sh -c "python manage.py migrate --noinput &&
+             python manage.py collectstatic --noinput &&
+             gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_BASE_PATH: ${BASE_PATH:-/}
+        VITE_API_PREFIX: ${BASE_PATH:-}
+        BASE_PATH: ${BASE_PATH:-}
+    restart: always
+    environment:
+      BASE_PATH: ${BASE_PATH:-}
+      NGINX_ENVSUBST_FILTER: BASE_PATH
+    volumes:
+      - konsis_media:/media:ro
+    ports:
+      - "127.0.0.1:8010:8000"
+    depends_on:
+      - web
+
+volumes:
+  konsis_pgdata:
+  konsis_media:

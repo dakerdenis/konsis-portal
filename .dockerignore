@@ -1,0 +1,11 @@
+venv/
+frontend/node_modules/
+frontend/dist/
+db.sqlite3
+*.pyc
+__pycache__/
+.pytest_cache/
+.env
+staticfiles/
+.git/
+.github/

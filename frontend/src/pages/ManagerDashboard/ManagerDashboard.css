@@ -1,0 +1,16 @@
+.m-layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.m-content {
+  margin-left: 240px;
+  padding: 32px 36px;
+}
+
+@media (max-width: 768px) {
+  .m-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+}
