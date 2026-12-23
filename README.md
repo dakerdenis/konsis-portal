@@ -61,7 +61,7 @@ flowchart LR
 | Frontend | React 19, TypeScript, Vite, Zustand, i18next |
 | Database | PostgreSQL 15 (SQLite for local development) |
 | Infrastructure | Docker Compose, Gunicorn, Nginx |
-| Quality | pytest, Ruff, ESLint, GitHub Actions, Dependabot |
+| Quality | pytest, Ruff, ESLint, GitHub Actions |
 
 **In production:** Ubuntu 24.04 VPS, Dockerized stack behind Nginx, Let's Encrypt SSL, and a GitHub Actions pipeline that runs the tests and then deploys over SSH.
 
